@@ -1,0 +1,48 @@
+{
+  "name": "aoi-lint",
+  "version": "0.1.0",
+  "description": "Conformance checker for AOI-CLI tools. Itself an AOI tool.",
+  "type": "module",
+  "bin": {
+    "aoi-lint": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "prepublishOnly": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --import tsx src/lint.test.ts"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.3"
+  },
+  "license": "MIT",
+  "author": "Kevin Hunt <kevinhunt@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agentoperable/aoi-lint.git"
+  },
+  "homepage": "https://machinemode.io/spec#18-conformance--aoi-lint",
+  "bugs": {
+    "url": "https://github.com/agentoperable/aoi-lint/issues"
+  },
+  "keywords": [
+    "aoi",
+    "agent-operable",
+    "machine-mode",
+    "cli",
+    "lint",
+    "conformance",
+    "jsonl"
+  ]
+}
